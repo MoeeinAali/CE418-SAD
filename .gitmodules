@@ -1,0 +1,15 @@
+[submodule "Backend"]
+	path = Backend
+	url = https://github.com/SAD-LakLak/Backend
+[submodule "Frontend-Supplier"]
+	path = Frontend-Supplier
+	url = https://github.com/SAD-LakLak/Frontend-Supplier
+[submodule "Frontend"]
+	path = Frontend
+	url = https://github.com/SAD-LakLak/Frontend
+[submodule "Frontend-Wiki"]
+	path = Frontend-Wiki
+	url = https://github.com/SAD-LakLak/Frontend-Wiki
+[submodule "Documents"]
+	path = Documents
+	url = https://github.com/SAD-LakLak/Documents
